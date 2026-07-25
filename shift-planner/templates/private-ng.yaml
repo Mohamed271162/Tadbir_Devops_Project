@@ -1,26 +1,15 @@
-# apiVersion: eksctl.io/v1alpha5
-# kind: ClusterConfig
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
 
-# metadata:
-#   name: mern-cluster
-#   region: us-east-1
+metadata:
+  name: mern-cluster
+  region: us-east-1
 
-# managedNodeGroups:
-#   - name: private-nodegroupp
-#     instanceType: c7i-flex.large
-
-#     desiredCapacity: 1
-#     minSize: 1
-#     maxSize: 2
-
-#     privateNetworking: true
-
-#     subnets:
-#       - subnet-0d40bc21bfb272549  
-
-#     labels:
-#       role: app
-
-#     iam:
-#       withAddonPolicies:
-#         albIngress: true
+nodeGroups:
+  - name: micro-node
+    instanceType: c7i-flex.large
+    desiredCapacity: 1
+    minSize: 1
+    maxSize: 3
+    iam:
+      instanceRoleARN: arn:aws:iam::948580599921:role/TadbirRole
