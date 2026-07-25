@@ -1,7 +1,7 @@
 # Tadbir_Devops_Project
 <div align="center">
 
-# 🚀 Tadbir DevOps Project
+#  Tadbir DevOps Project
 
 ### Production-Ready MERN Application deployed on AWS EKS using Kubernetes & DevOps Best Practices
 
@@ -16,7 +16,7 @@
 
 ---
 
-# 📖 Overview
+#  Overview
 
 Tadbir is a cloud-native MERN Stack application deployed on **Amazon EKS** following DevOps best practices.
 
@@ -24,7 +24,7 @@ The project demonstrates a complete Kubernetes production deployment including i
 
 ---
 
-# 🏗️ Architecture
+#  Architecture
 
 ```
                     Internet
@@ -51,7 +51,7 @@ The project demonstrates a complete Kubernetes production deployment including i
 
 ---
 
-# ☁️ AWS Services Used
+#  AWS Services Used
 
 - Amazon EKS
 - Amazon EC2
@@ -65,7 +65,7 @@ The project demonstrates a complete Kubernetes production deployment including i
 
 ---
 
-# 🐳 Containerization
+#  Containerization
 
 - Dockerized Frontend
 - Dockerized Backend
@@ -75,7 +75,7 @@ The project demonstrates a complete Kubernetes production deployment including i
 
 ---
 
-# ☸️ Kubernetes Components
+#  Kubernetes Components
 
 - Namespace
 - Deployment
@@ -89,7 +89,7 @@ The project demonstrates a complete Kubernetes production deployment including i
 
 ---
 
-# 📦 Helm Chart
+# Helm Chart
 
 The application is packaged as a reusable Helm Chart.
 
@@ -121,7 +121,7 @@ helm upgrade tadbir ./helm
 
 ---
 
-# 📊 Monitoring Stack
+#  Monitoring Stack
 
 Monitoring is implemented using:
 
@@ -141,7 +141,7 @@ Metrics collected from:
 
 ---
 
-# 📈 Grafana Dashboards
+#  Grafana Dashboards
 
 Included dashboards monitor:
 
@@ -159,7 +159,7 @@ Included dashboards monitor:
 
 ---
 
-# 🔐 Security
+#  Security
 
 - IAM Roles
 - OIDC Provider
@@ -169,7 +169,7 @@ Included dashboards monitor:
 
 ---
 
-# ⚙️ CI/CD Ready
+#  CI/CD Ready
 
 The project is designed to support CI/CD pipelines using:
 
@@ -197,7 +197,7 @@ Deploy to Amazon EKS
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```
 Tadbir/
@@ -214,7 +214,7 @@ Tadbir/
 
 ---
 
-# 🛠️ Technologies
+#  Technologies
 
 - Node.js
 - React
@@ -230,7 +230,7 @@ Tadbir/
 
 ---
 
-# 🚀 Deployment
+#  Deployment
 
 Clone Repository
 
@@ -259,7 +259,7 @@ helm install tadbir ./helm
 
 ---
 
-# 📸 Screenshots
+#  Screenshots
 
 ## Application
 
@@ -287,7 +287,7 @@ kubectl get all
 
 ---
 
-# 🎯 Features
+#  Features
 
 - ✅ Dockerized MERN Application
 - ✅ Amazon EKS Deployment
@@ -303,7 +303,7 @@ kubectl get all
 
 ---
 
-# 👨‍💻 Author
+#  Author
 
 **Mohamed Ashraf**
 
@@ -315,8 +315,4 @@ LinkedIn:
 GitHub:
 > https://github.com/Mohamed271162
 
----
-
-# ⭐ If you like this project
-
-Give it a ⭐ on GitHub!
+-------
